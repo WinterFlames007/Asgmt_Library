@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+data/.writer.lock
+data/snapshots/
+data/CURRENT
+data/*.tmp
