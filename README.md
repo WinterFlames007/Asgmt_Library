@@ -4,7 +4,7 @@ A local Python terminal application for finding books, issuing and returning loa
 
 ## Run it on Windows
 
-1. Extract the ZIP. Open the NCL_Library folder containing main.py.
+1. Extract the ZIP. Open the extracted folder containing main.py.
 2. Open PowerShell in that folder. With Python 3.10 or newer installed, run:
 
    ```powershell
@@ -23,7 +23,7 @@ Use B2 on a fresh copy. Enter 4, B2, M001 and 14 when prompted. Alice now has th
 
 | Options | Action |
 |---|---|
-| 1, 2 | List books or search. Enter a field and value, then press Enter at the next field prompt to run. Multiple fields must all match. Availability accepts true or false. |
+| 1, 2 | List books or search. Pick a field number or type its name, then enter the value. The result appears immediately. Pick 7 for combined filters and press Enter after the last filter. Availability accepts yes/no or true/false. |
 | 3, 6 | List members and balances, or display one member’s active loans. |
 | 4, 5 | Borrow or join a queue, or return a loan. Use the short book ID displayed beside the title. |
 | 7, 8 | Add a book or register a member. Optional text fields accept Enter. Enter 0 for unknown page count. |
@@ -44,12 +44,10 @@ Use B2 on a fresh copy. Enter 4, B2, M001 and 14 when prompted. Alice now has th
 | library_app/storage.py | CSVStorage loads validated records and saves complete snapshots. |
 | data/ | Four starter CSVs. After a change, CURRENT identifies the active snapshot under data/snapshots/. |
 | tests/test_report.py | Ten numbered tests corresponding to the report table. |
-| tests/test_library.py | Additional validation, storage, migration and error-handling tests. |
+| tests/test_library.py | Additional validation, storage and error-handling tests. |
 | benchmark.py, plot_results.py | Measure nine workloads and draw the ISBN search graph. |
-| results/ | Measured runtimes, environment, test output and graph. |
-| docs/ | Design notes, CSV schemas, report test outcomes and demonstration guide. |
+| results/ | Measured runtimes, environment and graph. |
 | DEPLOYMENT.md | Launch, backup and recovery instructions. |
-| legacy_original/, migrate_legacy.py | Earlier-format sample files and optional conversion tool. |
 
 ## Verify the assignment
 
@@ -59,3 +57,9 @@ py benchmark.py
 ```
 
 Tests use independent records and temporary directories. Benchmarks generate catalogues of 100, 1,000 and 10,000 books. To regenerate the supplied graph, install matplotlib with `py -m pip install matplotlib` and run `py plot_results.py`. This optional dependency draws the figure from the measured CSV. The project runs one writing session per data folder.
+
+## Capture your own test evidence
+
+Run `py evidence.py 1` for report row 1. Replace 1 with any number up to 10. Each command runs the corresponding test with independent data, prints the scenario input and observed assertion values, and reports OK or a failure. On Windows press Win + Shift + S to capture the command, input and results together. Save the image as T01.png through T10.png. Place the image beside the matching row or refer to its numbered figure in an appendix. For interactive menu evidence use a separate freshly extracted folder and capture the menu prompts as you enter values.
+
+Run `py benchmark.py` to print the median seconds per operation for all three sizes. The CSV keeps nanoseconds for precision. Run `py plot_results.py` to update the search graph from that CSV. In PowerShell use `Start-Process .\results\search_performance.png` to open it.

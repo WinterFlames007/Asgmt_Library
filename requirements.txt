@@ -1,2 +1,0 @@
-# No third-party dependencies required for the library, tests or benchmark.
-# Optional plotting only: install matplotlib separately as described in README.md.

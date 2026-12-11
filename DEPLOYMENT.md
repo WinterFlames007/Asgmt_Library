@@ -38,10 +38,8 @@ Never remove a lock to force access while another process is running.
 
 - `py` not found: install/select Python; on Linux/macOS use python3.
 - Cannot open file: enter the extracted folder containing main.py.
-- Invalid CSV header: use the new schemas, not the legacy files renamed to new filenames.
 - Save/permission failure: the prior committed snapshot remains current; fix folder permissions or disk space and retry.
 - Missing table: restore a complete snapshot/backup, including the header-only Waitlists.csv when empty.
-- Large fines: loans imported with the optional migration utility date from 2024. Use new demo records for current-date demonstrations.
 
 ## Verification
 

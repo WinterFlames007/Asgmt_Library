@@ -1,0 +1,4 @@
+book_id,isbn,title,author,genre,total_copies,available_copies,borrow_count,publisher,pages
+B1,9780000000019,Python Basics,A. Khan,Computing,2,2,0,,0
+B2,9780000000026,Data Skills,A. Khan,Computing,1,1,0,,0
+B3,9780000000033,Northern Stories,J. Hart,Fiction,3,3,0,,0

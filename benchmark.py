@@ -92,7 +92,10 @@ def main():
                     rows.append((n, name, round(queue_removal(n, factory, 64), 2), BATCHES, 64))
             finally:
                 store.release()
-        print(f'Completed {n:,} records.')
+        print(f'\n{n:,} books (or waiting members for the queue tests)')
+        for size, name, median_ns, _, _ in rows:
+            if size == n:
+                print(f'{name:24} {median_ns / 1e9:.10f} seconds per operation')
     with (RESULTS/'benchmark_results.csv').open('w', newline='', encoding='utf-8') as output:
         writer = csv.writer(output)
         writer.writerow(['n','operation','median_ns','repeats','iterations'])

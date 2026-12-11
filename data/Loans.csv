@@ -1,0 +1,1 @@
+loan_id,member_id,book_id,borrowed_on,due_on,returned_on,fine_pence
