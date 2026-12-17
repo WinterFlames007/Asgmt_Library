@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
+.vscode/
 .venv/
-data/.writer.lock
-data/snapshots/
-data/CURRENT
-data/*.tmp
+/exports/
+/performance_results/

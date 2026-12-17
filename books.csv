@@ -1,0 +1,1001 @@
+isbn,title,author,genre,total_copies
+9780000000002,Python Foundations,Daniel Smith,Computing,5
+9780000000019,Data Structures and Algorithms,James Wilson,Computing,1
+9780000000026,Computer Networks,Sarah Johnson,Computing,1
+9780000000033,Foundations of Software Engineering,Emma Mitchell,Computing,1
+9780000000040,Foundations of Web Development,Michael Williams,Computing,1
+9780000000057,Foundations of Databases,Olivia Davies,Computing,1
+9780000000064,Foundations of Cyber Security,William Lewis,Computing,1
+9780000000071,Foundations of Cloud Computing,Amelia Nelson,Computing,1
+9780000000088,Foundations of Artificial Intelligence,Noah Cooper,Computing,1
+9780000000095,Foundations of Operating Systems,Grace Anderson,Computing,1
+9780000000101,Foundations of Algorithms,Thomas Hall,Computing,1
+9780000000118,Foundations of Computer Architecture,Sophie Baker,Computing,1
+9780000000125,Foundations of Programming,Oliver Parker,Computing,1
+9780000000132,Foundations of Data Science,Isabella Brown,Computing,1
+9780000000149,Foundations of Mobile Development,George Thompson,Computing,1
+9780000000156,Foundations of Human Computer Interaction,Mia King,Computing,1
+9780000000163,Foundations of Distributed Systems,Henry Evans,Computing,6
+9780000000170,Foundations of Machine Learning,Charlotte Smith,Computing,6
+9780000000187,Foundations of Systems Analysis,Jack Robinson,Computing,2
+9780000000194,Foundations of Digital Technologies,Emily Young,Computing,2
+9780000000200,Python: A Practical Guide,Alexander Carter,Computing,5
+9780000000217,Data Structures: A Practical Guide,Ava Taylor,Computing,3
+9780000000224,Computer Networks: A Practical Guide,Leo Walker,Computing,2
+9780000000231,Software Engineering: A Practical Guide,Jessica Clark,Computing,5
+9780000000248,Web Development: A Practical Guide,Samuel Adams,Computing,2
+9780000000255,Databases: A Practical Guide,Freya Morgan,Computing,2
+9780000000262,Cyber Security: A Practical Guide,Oscar Wilson,Computing,6
+9780000000279,Cloud Computing: A Practical Guide,Ella Green,Computing,6
+9780000000286,Artificial Intelligence: A Practical Guide,Adam Scott,Computing,4
+9780000000293,Operating Systems: A Practical Guide,Hannah Turner,Computing,4
+9780000000309,Algorithms: A Practical Guide,Ethan Johnson,Computing,2
+9780000000316,Computer Architecture: A Practical Guide,Lily Wright,Computing,3
+9780000000323,Programming: A Practical Guide,Lucas Allen,Computing,2
+9780000000330,Data Science: A Practical Guide,Ruby Mitchell,Computing,3
+9780000000347,Mobile Development: A Practical Guide,Benjamin Williams,Computing,4
+9780000000354,Human Computer Interaction: A Practical Guide,Chloe Davies,Computing,2
+9780000000361,Distributed Systems: A Practical Guide,Isaac Lewis,Computing,3
+9780000000378,Machine Learning: A Practical Guide,Alice Nelson,Computing,3
+9780000000385,Systems Analysis: A Practical Guide,Jacob Cooper,Computing,4
+9780000000392,Digital Technologies: A Practical Guide,Eva Anderson,Computing,6
+9780000000408,Introduction to Python,James Hall,Computing,6
+9780000000415,Introduction to Data Structures,Sarah Baker,Computing,3
+9780000000422,Introduction to Computer Networks,Daniel Parker,Computing,4
+9780000000439,Introduction to Software Engineering,Emma Brown,Computing,5
+9780000000446,Introduction to Web Development,Michael Thompson,Computing,6
+9780000000453,Introduction to Databases,Olivia King,Computing,6
+9780000000460,Introduction to Cyber Security,William Evans,Computing,5
+9780000000477,Introduction to Cloud Computing,Amelia Smith,Computing,5
+9780000000484,Introduction to Artificial Intelligence,Noah Robinson,Computing,6
+9780000000491,Introduction to Operating Systems,Grace Young,Computing,5
+9780000000507,Introduction to Algorithms,Thomas Carter,Computing,4
+9780000000514,Introduction to Computer Architecture,Sophie Taylor,Computing,6
+9780000000521,Introduction to Programming,Oliver Walker,Computing,5
+9780000000538,Introduction to Data Science,Isabella Clark,Computing,5
+9780000000545,Introduction to Mobile Development,George Adams,Computing,3
+9780000000552,Introduction to Human Computer Interaction,Mia Morgan,Computing,3
+9780000000569,Introduction to Distributed Systems,Henry Wilson,Computing,4
+9780000000576,Introduction to Machine Learning,Charlotte Green,Computing,4
+9780000000583,Introduction to Systems Analysis,Jack Scott,Computing,4
+9780000000590,Introduction to Digital Technologies,Emily Turner,Computing,6
+9780000000606,Python in Practice,James Johnson,Computing,6
+9780000000613,Data Structures in Practice,Sarah Wright,Computing,5
+9780000000620,Computer Networks in Practice,Daniel Allen,Computing,6
+9780000000637,Software Engineering in Practice,Emma Mitchell,Computing,2
+9780000000644,Web Development in Practice,Michael Williams,Computing,3
+9780000000651,Databases in Practice,Olivia Davies,Computing,3
+9780000000668,Cyber Security in Practice,William Lewis,Computing,4
+9780000000675,Cloud Computing in Practice,Amelia Nelson,Computing,3
+9780000000682,Artificial Intelligence in Practice,Noah Cooper,Computing,4
+9780000000699,Operating Systems in Practice,Grace Anderson,Computing,4
+9780000000705,Algorithms in Practice,Thomas Hall,Computing,4
+9780000000712,Computer Architecture in Practice,Sophie Baker,Computing,3
+9780000000729,Programming in Practice,Oliver Parker,Computing,2
+9780000000736,Data Science in Practice,Isabella Brown,Computing,4
+9780000000743,Mobile Development in Practice,George Thompson,Computing,2
+9780000000750,Human Computer Interaction in Practice,Mia King,Computing,5
+9780000000767,Distributed Systems in Practice,Henry Evans,Computing,2
+9780000000774,Machine Learning in Practice,Charlotte Smith,Computing,4
+9780000000781,Systems Analysis in Practice,Jack Robinson,Computing,6
+9780000000798,Digital Technologies in Practice,Emily Young,Computing,6
+9780000000804,Principles of Python,Alexander Carter,Computing,6
+9780000000811,Principles of Data Structures,Ava Taylor,Computing,4
+9780000000828,Principles of Computer Networks,Leo Walker,Computing,4
+9780000000835,Principles of Software Engineering,Jessica Clark,Computing,6
+9780000000842,Principles of Web Development,Samuel Adams,Computing,3
+9780000000859,Principles of Databases,Freya Morgan,Computing,5
+9780000000866,Principles of Cyber Security,Oscar Wilson,Computing,4
+9780000000873,Principles of Cloud Computing,Ella Green,Computing,6
+9780000000880,Principles of Artificial Intelligence,Adam Scott,Computing,6
+9780000000897,Principles of Operating Systems,Hannah Turner,Computing,5
+9780000000903,Principles of Algorithms,Ethan Johnson,Computing,2
+9780000000910,Principles of Computer Architecture,Lily Wright,Computing,3
+9780000000927,Principles of Programming,Lucas Allen,Computing,5
+9780000000934,Principles of Data Science,Ruby Mitchell,Computing,3
+9780000000941,Principles of Mobile Development,Benjamin Williams,Computing,2
+9780000000958,Principles of Human Computer Interaction,Chloe Davies,Computing,5
+9780000000965,Principles of Distributed Systems,Isaac Lewis,Computing,5
+9780000000972,Principles of Machine Learning,Alice Nelson,Computing,4
+9780000000989,Principles of Systems Analysis,Jacob Cooper,Computing,4
+9780000000996,Principles of Digital Technologies,Eva Anderson,Computing,4
+9780000001009,Advanced Python,James Hall,Computing,5
+9780000001016,Advanced Data Structures,Sarah Baker,Computing,5
+9780000001023,Advanced Computer Networks,Daniel Parker,Computing,5
+9780000001030,Advanced Software Engineering,Emma Brown,Computing,5
+9780000001047,Advanced Web Development,Michael Thompson,Computing,2
+9780000001054,Advanced Databases,Olivia King,Computing,6
+9780000001061,Advanced Cyber Security,William Evans,Computing,5
+9780000001078,Advanced Cloud Computing,Amelia Smith,Computing,2
+9780000001085,Advanced Artificial Intelligence,Noah Robinson,Computing,4
+9780000001092,Advanced Operating Systems,Grace Young,Computing,4
+9780000001108,Advanced Algorithms,Thomas Carter,Computing,5
+9780000001115,Advanced Computer Architecture,Sophie Taylor,Computing,3
+9780000001122,Advanced Programming,Oliver Walker,Computing,4
+9780000001139,Advanced Data Science,Isabella Clark,Computing,3
+9780000001146,Advanced Mobile Development,George Adams,Computing,3
+9780000001153,Advanced Human Computer Interaction,Mia Morgan,Computing,6
+9780000001160,Advanced Distributed Systems,Henry Wilson,Computing,4
+9780000001177,Advanced Machine Learning,Charlotte Green,Computing,3
+9780000001184,Advanced Systems Analysis,Jack Scott,Computing,5
+9780000001191,Advanced Digital Technologies,Emily Turner,Computing,3
+9780000001207,Understanding Python,James Johnson,Computing,3
+9780000001214,Understanding Data Structures,Sarah Wright,Computing,5
+9780000001221,Understanding Computer Networks,Daniel Allen,Computing,6
+9780000001238,Understanding Software Engineering,Emma Mitchell,Computing,4
+9780000001245,Understanding Web Development,Michael Williams,Computing,6
+9780000001252,Understanding Databases,Olivia Davies,Computing,4
+9780000001269,Understanding Cyber Security,William Lewis,Computing,6
+9780000001276,Understanding Cloud Computing,Amelia Nelson,Computing,5
+9780000001283,Understanding Artificial Intelligence,Noah Cooper,Computing,6
+9780000001290,Understanding Operating Systems,Grace Anderson,Computing,3
+9780000001306,Understanding Algorithms,Thomas Hall,Computing,5
+9780000001313,Understanding Computer Architecture,Sophie Baker,Computing,2
+9780000001320,Understanding Programming,Oliver Parker,Computing,4
+9780000001337,Understanding Data Science,Isabella Brown,Computing,4
+9780000001344,Understanding Mobile Development,George Thompson,Computing,2
+9780000001351,Understanding Human Computer Interaction,Mia King,Computing,5
+9780000001368,Understanding Distributed Systems,Henry Evans,Computing,6
+9780000001375,Understanding Machine Learning,Charlotte Smith,Computing,3
+9780000001382,Understanding Systems Analysis,Jack Robinson,Computing,3
+9780000001399,Understanding Digital Technologies,Emily Young,Computing,2
+9780000001405,Python: Core Concepts,Alexander Carter,Computing,2
+9780000001412,Data Structures: Core Concepts,Ava Taylor,Computing,3
+9780000001429,Computer Networks: Core Concepts,Leo Walker,Computing,4
+9780000001436,Software Engineering: Core Concepts,Jessica Clark,Computing,4
+9780000001443,Web Development: Core Concepts,Samuel Adams,Computing,2
+9780000001450,Databases: Core Concepts,Freya Morgan,Computing,2
+9780000001467,Cyber Security: Core Concepts,Oscar Wilson,Computing,6
+9780000001474,Cloud Computing: Core Concepts,Ella Green,Computing,5
+9780000001481,Artificial Intelligence: Core Concepts,Adam Scott,Computing,3
+9780000001498,Operating Systems: Core Concepts,Hannah Turner,Computing,3
+9780000001504,Algorithms: Core Concepts,Ethan Johnson,Computing,4
+9780000001511,Computer Architecture: Core Concepts,Lily Wright,Computing,3
+9780000001528,Programming: Core Concepts,Lucas Allen,Computing,4
+9780000001535,Data Science: Core Concepts,Ruby Mitchell,Computing,5
+9780000001542,Mobile Development: Core Concepts,Benjamin Williams,Computing,6
+9780000001559,Human Computer Interaction: Core Concepts,Chloe Davies,Computing,5
+9780000001566,Distributed Systems: Core Concepts,Isaac Lewis,Computing,3
+9780000001573,Machine Learning: Core Concepts,Alice Nelson,Computing,4
+9780000001580,Systems Analysis: Core Concepts,Jacob Cooper,Computing,4
+9780000001597,Digital Technologies: Core Concepts,Eva Anderson,Computing,4
+9780000001603,Python Handbook,James Hall,Computing,2
+9780000001610,Data Structures Handbook,Sarah Baker,Computing,2
+9780000001627,Computer Networks Handbook,Daniel Parker,Computing,6
+9780000001634,Software Engineering Handbook,Emma Brown,Computing,5
+9780000001641,Web Development Handbook,Michael Thompson,Computing,2
+9780000001658,Databases Handbook,Olivia King,Computing,6
+9780000001665,Cyber Security Handbook,William Evans,Computing,3
+9780000001672,Cloud Computing Handbook,Amelia Smith,Computing,4
+9780000001689,Artificial Intelligence Handbook,Noah Robinson,Computing,4
+9780000001696,Operating Systems Handbook,Grace Young,Computing,6
+9780000001702,Algorithms Handbook,Thomas Carter,Computing,6
+9780000001719,Computer Architecture Handbook,Sophie Taylor,Computing,2
+9780000001726,Programming Handbook,Oliver Walker,Computing,5
+9780000001733,Data Science Handbook,Isabella Clark,Computing,5
+9780000001740,Mobile Development Handbook,George Adams,Computing,2
+9780000001757,Human Computer Interaction Handbook,Mia Morgan,Computing,6
+9780000001764,Distributed Systems Handbook,Henry Wilson,Computing,2
+9780000001771,Machine Learning Handbook,Charlotte Green,Computing,2
+9780000001788,Systems Analysis Handbook,Jack Scott,Computing,6
+9780000001795,Digital Technologies Handbook,Emily Turner,Computing,5
+9780000001801,Studies in Python,James Johnson,Computing,4
+9780000001818,Studies in Data Structures,Sarah Wright,Computing,4
+9780000001825,Studies in Computer Networks,Daniel Allen,Computing,4
+9780000001832,Studies in Software Engineering,Emma Mitchell,Computing,6
+9780000001849,Studies in Web Development,Michael Williams,Computing,2
+9780000001856,Studies in Databases,Olivia Davies,Computing,4
+9780000001863,Studies in Cyber Security,William Lewis,Computing,3
+9780000001870,Studies in Cloud Computing,Amelia Nelson,Computing,6
+9780000001887,Studies in Artificial Intelligence,Noah Cooper,Computing,4
+9780000001894,Studies in Operating Systems,Grace Anderson,Computing,2
+9780000001900,Studies in Algorithms,Thomas Hall,Computing,4
+9780000001917,Studies in Computer Architecture,Sophie Baker,Computing,4
+9780000001924,Studies in Programming,Oliver Parker,Computing,3
+9780000001931,Studies in Data Science,Isabella Brown,Computing,3
+9780000001948,Studies in Mobile Development,George Thompson,Computing,2
+9780000001955,Studies in Human Computer Interaction,Mia King,Computing,3
+9780000001962,Studies in Distributed Systems,Henry Evans,Computing,4
+9780000001979,Studies in Machine Learning,Charlotte Smith,Computing,6
+9780000001986,Studies in Systems Analysis,Jack Robinson,Computing,5
+9780000001993,Studies in Digital Technologies,Emily Young,Computing,3
+9780000002006,Foundations of Business Management,Alexander Carter,Business,6
+9780000002013,Foundations of Leadership,Ava Taylor,Business,3
+9780000002020,Foundations of Marketing,Leo Walker,Business,6
+9780000002037,Foundations of Project Management,Jessica Clark,Business,5
+9780000002044,Foundations of Entrepreneurship,Samuel Adams,Business,4
+9780000002051,Foundations of Operations Management,Freya Morgan,Business,5
+9780000002068,Foundations of Human Resources,Oscar Wilson,Business,2
+9780000002075,Foundations of Accounting,Ella Green,Business,6
+9780000002082,Foundations of Business Strategy,Adam Scott,Business,2
+9780000002099,Foundations of Supply Chain,Hannah Turner,Business,2
+9780000002105,Business Management: A Practical Guide,Ethan Johnson,Business,5
+9780000002112,Leadership: A Practical Guide,Lily Wright,Business,3
+9780000002129,Marketing: A Practical Guide,Lucas Allen,Business,3
+9780000002136,Project Management: A Practical Guide,Ruby Mitchell,Business,3
+9780000002143,Entrepreneurship: A Practical Guide,Benjamin Williams,Business,3
+9780000002150,Operations Management: A Practical Guide,Chloe Davies,Business,2
+9780000002167,Human Resources: A Practical Guide,Isaac Lewis,Business,2
+9780000002174,Accounting: A Practical Guide,Alice Nelson,Business,4
+9780000002181,Business Strategy: A Practical Guide,Jacob Cooper,Business,4
+9780000002198,Supply Chain: A Practical Guide,Eva Anderson,Business,6
+9780000002204,Introduction to Business Management,James Hall,Business,5
+9780000002211,Introduction to Leadership,Sarah Baker,Business,2
+9780000002228,Introduction to Marketing,Daniel Parker,Business,3
+9780000002235,Introduction to Project Management,Emma Brown,Business,5
+9780000002242,Introduction to Entrepreneurship,Michael Thompson,Business,3
+9780000002259,Introduction to Operations Management,Olivia King,Business,5
+9780000002266,Introduction to Human Resources,William Evans,Business,2
+9780000002273,Introduction to Accounting,Amelia Smith,Business,4
+9780000002280,Introduction to Business Strategy,Noah Robinson,Business,3
+9780000002297,Introduction to Supply Chain,Grace Young,Business,4
+9780000002303,Business Management in Practice,Thomas Carter,Business,2
+9780000002310,Leadership in Practice,Sophie Taylor,Business,2
+9780000002327,Marketing in Practice,Oliver Walker,Business,3
+9780000002334,Project Management in Practice,Isabella Clark,Business,6
+9780000002341,Entrepreneurship in Practice,George Adams,Business,6
+9780000002358,Operations Management in Practice,Mia Morgan,Business,3
+9780000002365,Human Resources in Practice,Henry Wilson,Business,2
+9780000002372,Accounting in Practice,Charlotte Green,Business,2
+9780000002389,Business Strategy in Practice,Jack Scott,Business,5
+9780000002396,Supply Chain in Practice,Emily Turner,Business,6
+9780000002402,Principles of Business Management,James Johnson,Business,2
+9780000002419,Principles of Leadership,Sarah Wright,Business,3
+9780000002426,Principles of Marketing,Daniel Allen,Business,4
+9780000002433,Principles of Project Management,Emma Mitchell,Business,4
+9780000002440,Principles of Entrepreneurship,Michael Williams,Business,2
+9780000002457,Principles of Operations Management,Olivia Davies,Business,6
+9780000002464,Principles of Human Resources,William Lewis,Business,3
+9780000002471,Principles of Accounting,Amelia Nelson,Business,6
+9780000002488,Principles of Business Strategy,Noah Cooper,Business,5
+9780000002495,Principles of Supply Chain,Grace Anderson,Business,3
+9780000002501,Advanced Business Management,Thomas Hall,Business,2
+9780000002518,Advanced Leadership,Sophie Baker,Business,2
+9780000002525,Advanced Marketing,Oliver Parker,Business,4
+9780000002532,Advanced Project Management,Isabella Brown,Business,2
+9780000002549,Advanced Entrepreneurship,George Thompson,Business,3
+9780000002556,Advanced Operations Management,Mia King,Business,3
+9780000002563,Advanced Human Resources,Henry Evans,Business,2
+9780000002570,Advanced Accounting,Charlotte Smith,Business,3
+9780000002587,Advanced Business Strategy,Jack Robinson,Business,3
+9780000002594,Advanced Supply Chain,Emily Young,Business,6
+9780000002600,Understanding Business Management,Alexander Carter,Business,6
+9780000002617,Understanding Leadership,Ava Taylor,Business,4
+9780000002624,Understanding Marketing,Leo Walker,Business,3
+9780000002631,Understanding Project Management,Jessica Clark,Business,6
+9780000002648,Understanding Entrepreneurship,Samuel Adams,Business,5
+9780000002655,Understanding Operations Management,Freya Morgan,Business,3
+9780000002662,Understanding Human Resources,Oscar Wilson,Business,3
+9780000002679,Understanding Accounting,Ella Green,Business,5
+9780000002686,Understanding Business Strategy,Adam Scott,Business,6
+9780000002693,Understanding Supply Chain,Hannah Turner,Business,5
+9780000002709,Business Management: Core Concepts,Ethan Johnson,Business,3
+9780000002716,Leadership: Core Concepts,Lily Wright,Business,2
+9780000002723,Marketing: Core Concepts,Lucas Allen,Business,5
+9780000002730,Project Management: Core Concepts,Ruby Mitchell,Business,5
+9780000002747,Entrepreneurship: Core Concepts,Benjamin Williams,Business,5
+9780000002754,Operations Management: Core Concepts,Chloe Davies,Business,2
+9780000002761,Human Resources: Core Concepts,Isaac Lewis,Business,5
+9780000002778,Accounting: Core Concepts,Alice Nelson,Business,4
+9780000002785,Business Strategy: Core Concepts,Jacob Cooper,Business,5
+9780000002792,Supply Chain: Core Concepts,Eva Anderson,Business,2
+9780000002808,Business Management Handbook,James Hall,Business,5
+9780000002815,Leadership Handbook,Sarah Baker,Business,6
+9780000002822,Marketing Handbook,Daniel Parker,Business,4
+9780000002839,Project Management Handbook,Emma Brown,Business,4
+9780000002846,Entrepreneurship Handbook,Michael Thompson,Business,2
+9780000002853,Operations Management Handbook,Olivia King,Business,3
+9780000002860,Human Resources Handbook,William Evans,Business,6
+9780000002877,Accounting Handbook,Amelia Smith,Business,3
+9780000002884,Business Strategy Handbook,Noah Robinson,Business,2
+9780000002891,Supply Chain Handbook,Grace Young,Business,4
+9780000002907,Studies in Business Management,Thomas Carter,Business,2
+9780000002914,Studies in Leadership,Sophie Taylor,Business,5
+9780000002921,Studies in Marketing,Oliver Walker,Business,5
+9780000002938,Studies in Project Management,Isabella Clark,Business,4
+9780000002945,Studies in Entrepreneurship,George Adams,Business,5
+9780000002952,Studies in Operations Management,Mia Morgan,Business,5
+9780000002969,Studies in Human Resources,Henry Wilson,Business,3
+9780000002976,Studies in Accounting,Charlotte Green,Business,6
+9780000002983,Studies in Business Strategy,Jack Scott,Business,6
+9780000002990,Studies in Supply Chain,Emily Turner,Business,4
+9780000003003,Foundations of Mechanical Engineering,James Johnson,Engineering,6
+9780000003010,Foundations of Electrical Engineering,Sarah Wright,Engineering,5
+9780000003027,Foundations of Materials Engineering,Daniel Allen,Engineering,4
+9780000003034,Foundations of Civil Engineering,Emma Mitchell,Engineering,2
+9780000003041,Foundations of Robotics,Michael Williams,Engineering,4
+9780000003058,Foundations of Thermodynamics,Olivia Davies,Engineering,4
+9780000003065,Foundations of Control Systems,William Lewis,Engineering,2
+9780000003072,Foundations of Structural Design,Amelia Nelson,Engineering,4
+9780000003089,Foundations of Manufacturing,Noah Cooper,Engineering,6
+9780000003096,Foundations of Renewable Energy,Grace Anderson,Engineering,3
+9780000003102,Mechanical Engineering: A Practical Guide,Thomas Hall,Engineering,6
+9780000003119,Electrical Engineering: A Practical Guide,Sophie Baker,Engineering,3
+9780000003126,Materials Engineering: A Practical Guide,Oliver Parker,Engineering,5
+9780000003133,Civil Engineering: A Practical Guide,Isabella Brown,Engineering,3
+9780000003140,Robotics: A Practical Guide,George Thompson,Engineering,6
+9780000003157,Thermodynamics: A Practical Guide,Mia King,Engineering,3
+9780000003164,Control Systems: A Practical Guide,Henry Evans,Engineering,3
+9780000003171,Structural Design: A Practical Guide,Charlotte Smith,Engineering,4
+9780000003188,Manufacturing: A Practical Guide,Jack Robinson,Engineering,2
+9780000003195,Renewable Energy: A Practical Guide,Emily Young,Engineering,3
+9780000003201,Introduction to Mechanical Engineering,Alexander Carter,Engineering,6
+9780000003218,Introduction to Electrical Engineering,Ava Taylor,Engineering,6
+9780000003225,Introduction to Materials Engineering,Leo Walker,Engineering,5
+9780000003232,Introduction to Civil Engineering,Jessica Clark,Engineering,3
+9780000003249,Introduction to Robotics,Samuel Adams,Engineering,3
+9780000003256,Introduction to Thermodynamics,Freya Morgan,Engineering,3
+9780000003263,Introduction to Control Systems,Oscar Wilson,Engineering,5
+9780000003270,Introduction to Structural Design,Ella Green,Engineering,6
+9780000003287,Introduction to Manufacturing,Adam Scott,Engineering,5
+9780000003294,Introduction to Renewable Energy,Hannah Turner,Engineering,6
+9780000003300,Mechanical Engineering in Practice,Ethan Johnson,Engineering,5
+9780000003317,Electrical Engineering in Practice,Lily Wright,Engineering,5
+9780000003324,Materials Engineering in Practice,Lucas Allen,Engineering,4
+9780000003331,Civil Engineering in Practice,Ruby Mitchell,Engineering,4
+9780000003348,Robotics in Practice,Benjamin Williams,Engineering,2
+9780000003355,Thermodynamics in Practice,Chloe Davies,Engineering,3
+9780000003362,Control Systems in Practice,Isaac Lewis,Engineering,4
+9780000003379,Structural Design in Practice,Alice Nelson,Engineering,3
+9780000003386,Manufacturing in Practice,Jacob Cooper,Engineering,6
+9780000003393,Renewable Energy in Practice,Eva Anderson,Engineering,5
+9780000003409,Principles of Mechanical Engineering,James Hall,Engineering,2
+9780000003416,Principles of Electrical Engineering,Sarah Baker,Engineering,6
+9780000003423,Principles of Materials Engineering,Daniel Parker,Engineering,6
+9780000003430,Principles of Civil Engineering,Emma Brown,Engineering,3
+9780000003447,Principles of Robotics,Michael Thompson,Engineering,5
+9780000003454,Principles of Thermodynamics,Olivia King,Engineering,3
+9780000003461,Principles of Control Systems,William Evans,Engineering,5
+9780000003478,Principles of Structural Design,Amelia Smith,Engineering,4
+9780000003485,Principles of Manufacturing,Noah Robinson,Engineering,2
+9780000003492,Principles of Renewable Energy,Grace Young,Engineering,6
+9780000003508,Advanced Mechanical Engineering,Thomas Carter,Engineering,5
+9780000003515,Advanced Electrical Engineering,Sophie Taylor,Engineering,4
+9780000003522,Advanced Materials Engineering,Oliver Walker,Engineering,2
+9780000003539,Advanced Civil Engineering,Isabella Clark,Engineering,4
+9780000003546,Advanced Robotics,George Adams,Engineering,6
+9780000003553,Advanced Thermodynamics,Mia Morgan,Engineering,2
+9780000003560,Advanced Control Systems,Henry Wilson,Engineering,2
+9780000003577,Advanced Structural Design,Charlotte Green,Engineering,5
+9780000003584,Advanced Manufacturing,Jack Scott,Engineering,2
+9780000003591,Advanced Renewable Energy,Emily Turner,Engineering,4
+9780000003607,Understanding Mechanical Engineering,James Johnson,Engineering,3
+9780000003614,Understanding Electrical Engineering,Sarah Wright,Engineering,3
+9780000003621,Understanding Materials Engineering,Daniel Allen,Engineering,3
+9780000003638,Understanding Civil Engineering,Emma Mitchell,Engineering,4
+9780000003645,Understanding Robotics,Michael Williams,Engineering,4
+9780000003652,Understanding Thermodynamics,Olivia Davies,Engineering,4
+9780000003669,Understanding Control Systems,William Lewis,Engineering,4
+9780000003676,Understanding Structural Design,Amelia Nelson,Engineering,6
+9780000003683,Understanding Manufacturing,Noah Cooper,Engineering,3
+9780000003690,Understanding Renewable Energy,Grace Anderson,Engineering,2
+9780000003706,Mechanical Engineering: Core Concepts,Thomas Hall,Engineering,4
+9780000003713,Electrical Engineering: Core Concepts,Sophie Baker,Engineering,2
+9780000003720,Materials Engineering: Core Concepts,Oliver Parker,Engineering,2
+9780000003737,Civil Engineering: Core Concepts,Isabella Brown,Engineering,2
+9780000003744,Robotics: Core Concepts,George Thompson,Engineering,6
+9780000003751,Thermodynamics: Core Concepts,Mia King,Engineering,6
+9780000003768,Control Systems: Core Concepts,Henry Evans,Engineering,4
+9780000003775,Structural Design: Core Concepts,Charlotte Smith,Engineering,2
+9780000003782,Manufacturing: Core Concepts,Jack Robinson,Engineering,3
+9780000003799,Renewable Energy: Core Concepts,Emily Young,Engineering,2
+9780000003805,Mechanical Engineering Handbook,Alexander Carter,Engineering,6
+9780000003812,Electrical Engineering Handbook,Ava Taylor,Engineering,3
+9780000003829,Materials Engineering Handbook,Leo Walker,Engineering,4
+9780000003836,Civil Engineering Handbook,Jessica Clark,Engineering,3
+9780000003843,Robotics Handbook,Samuel Adams,Engineering,2
+9780000003850,Thermodynamics Handbook,Freya Morgan,Engineering,2
+9780000003867,Control Systems Handbook,Oscar Wilson,Engineering,5
+9780000003874,Structural Design Handbook,Ella Green,Engineering,5
+9780000003881,Manufacturing Handbook,Adam Scott,Engineering,4
+9780000003898,Renewable Energy Handbook,Hannah Turner,Engineering,2
+9780000003904,Studies in Mechanical Engineering,Ethan Johnson,Engineering,5
+9780000003911,Studies in Electrical Engineering,Lily Wright,Engineering,2
+9780000003928,Studies in Materials Engineering,Lucas Allen,Engineering,6
+9780000003935,Studies in Civil Engineering,Ruby Mitchell,Engineering,6
+9780000003942,Studies in Robotics,Benjamin Williams,Engineering,3
+9780000003959,Studies in Thermodynamics,Chloe Davies,Engineering,3
+9780000003966,Studies in Control Systems,Isaac Lewis,Engineering,3
+9780000003973,Studies in Structural Design,Alice Nelson,Engineering,5
+9780000003980,Studies in Manufacturing,Jacob Cooper,Engineering,3
+9780000003997,Studies in Renewable Energy,Eva Anderson,Engineering,4
+9780000004000,Foundations of Calculus,James Hall,Mathematics,3
+9780000004017,Foundations of Linear Algebra,Sarah Baker,Mathematics,3
+9780000004024,Foundations of Statistics,Daniel Parker,Mathematics,5
+9780000004031,Foundations of Probability,Emma Brown,Mathematics,6
+9780000004048,Foundations of Discrete Mathematics,Michael Thompson,Mathematics,6
+9780000004055,Foundations of Geometry,Olivia King,Mathematics,3
+9780000004062,Foundations of Numerical Methods,William Evans,Mathematics,5
+9780000004079,Foundations of Number Theory,Amelia Smith,Mathematics,5
+9780000004086,Calculus: A Practical Guide,Noah Robinson,Mathematics,6
+9780000004093,Linear Algebra: A Practical Guide,Grace Young,Mathematics,5
+9780000004109,Statistics: A Practical Guide,Thomas Carter,Mathematics,5
+9780000004116,Probability: A Practical Guide,Sophie Taylor,Mathematics,3
+9780000004123,Discrete Mathematics: A Practical Guide,Oliver Walker,Mathematics,2
+9780000004130,Geometry: A Practical Guide,Isabella Clark,Mathematics,4
+9780000004147,Numerical Methods: A Practical Guide,George Adams,Mathematics,3
+9780000004154,Number Theory: A Practical Guide,Mia Morgan,Mathematics,5
+9780000004161,Introduction to Calculus,Henry Wilson,Mathematics,2
+9780000004178,Introduction to Linear Algebra,Charlotte Green,Mathematics,4
+9780000004185,Introduction to Statistics,Jack Scott,Mathematics,4
+9780000004192,Introduction to Probability,Emily Turner,Mathematics,6
+9780000004208,Introduction to Discrete Mathematics,James Johnson,Mathematics,6
+9780000004215,Introduction to Geometry,Sarah Wright,Mathematics,4
+9780000004222,Introduction to Numerical Methods,Daniel Allen,Mathematics,6
+9780000004239,Introduction to Number Theory,Emma Mitchell,Mathematics,6
+9780000004246,Calculus in Practice,Michael Williams,Mathematics,6
+9780000004253,Linear Algebra in Practice,Olivia Davies,Mathematics,3
+9780000004260,Statistics in Practice,William Lewis,Mathematics,6
+9780000004277,Probability in Practice,Amelia Nelson,Mathematics,5
+9780000004284,Discrete Mathematics in Practice,Noah Cooper,Mathematics,5
+9780000004291,Geometry in Practice,Grace Anderson,Mathematics,2
+9780000004307,Numerical Methods in Practice,Thomas Hall,Mathematics,6
+9780000004314,Number Theory in Practice,Sophie Baker,Mathematics,3
+9780000004321,Principles of Calculus,Oliver Parker,Mathematics,6
+9780000004338,Principles of Linear Algebra,Isabella Brown,Mathematics,4
+9780000004345,Principles of Statistics,George Thompson,Mathematics,5
+9780000004352,Principles of Probability,Mia King,Mathematics,3
+9780000004369,Principles of Discrete Mathematics,Henry Evans,Mathematics,4
+9780000004376,Principles of Geometry,Charlotte Smith,Mathematics,6
+9780000004383,Principles of Numerical Methods,Jack Robinson,Mathematics,4
+9780000004390,Principles of Number Theory,Emily Young,Mathematics,5
+9780000004406,Advanced Calculus,Alexander Carter,Mathematics,4
+9780000004413,Advanced Linear Algebra,Ava Taylor,Mathematics,4
+9780000004420,Advanced Statistics,Leo Walker,Mathematics,6
+9780000004437,Advanced Probability,Jessica Clark,Mathematics,4
+9780000004444,Advanced Discrete Mathematics,Samuel Adams,Mathematics,6
+9780000004451,Advanced Geometry,Freya Morgan,Mathematics,6
+9780000004468,Advanced Numerical Methods,Oscar Wilson,Mathematics,4
+9780000004475,Advanced Number Theory,Ella Green,Mathematics,6
+9780000004482,Understanding Calculus,Adam Scott,Mathematics,4
+9780000004499,Understanding Linear Algebra,Hannah Turner,Mathematics,5
+9780000004505,Understanding Statistics,Ethan Johnson,Mathematics,3
+9780000004512,Understanding Probability,Lily Wright,Mathematics,6
+9780000004529,Understanding Discrete Mathematics,Lucas Allen,Mathematics,2
+9780000004536,Understanding Geometry,Ruby Mitchell,Mathematics,5
+9780000004543,Understanding Numerical Methods,Benjamin Williams,Mathematics,4
+9780000004550,Understanding Number Theory,Chloe Davies,Mathematics,5
+9780000004567,Calculus: Core Concepts,Isaac Lewis,Mathematics,5
+9780000004574,Linear Algebra: Core Concepts,Alice Nelson,Mathematics,3
+9780000004581,Statistics: Core Concepts,Jacob Cooper,Mathematics,2
+9780000004598,Probability: Core Concepts,Eva Anderson,Mathematics,5
+9780000004604,Discrete Mathematics: Core Concepts,James Hall,Mathematics,6
+9780000004611,Geometry: Core Concepts,Sarah Baker,Mathematics,4
+9780000004628,Numerical Methods: Core Concepts,Daniel Parker,Mathematics,5
+9780000004635,Number Theory: Core Concepts,Emma Brown,Mathematics,2
+9780000004642,Calculus Handbook,Michael Thompson,Mathematics,3
+9780000004659,Linear Algebra Handbook,Olivia King,Mathematics,5
+9780000004666,Statistics Handbook,William Evans,Mathematics,6
+9780000004673,Probability Handbook,Amelia Smith,Mathematics,4
+9780000004680,Discrete Mathematics Handbook,Noah Robinson,Mathematics,6
+9780000004697,Geometry Handbook,Grace Young,Mathematics,6
+9780000004703,Numerical Methods Handbook,Thomas Carter,Mathematics,5
+9780000004710,Number Theory Handbook,Sophie Taylor,Mathematics,4
+9780000004727,Studies in Calculus,Oliver Walker,Mathematics,4
+9780000004734,Studies in Linear Algebra,Isabella Clark,Mathematics,3
+9780000004741,Studies in Statistics,George Adams,Mathematics,4
+9780000004758,Foundations of Physics,Mia Morgan,Science,5
+9780000004765,Foundations of Chemistry,Henry Wilson,Science,5
+9780000004772,Foundations of Biology,Charlotte Green,Science,2
+9780000004789,Foundations of Environmental Science,Jack Scott,Science,3
+9780000004796,Foundations of Astronomy,Emily Turner,Science,2
+9780000004802,Foundations of Microbiology,James Johnson,Science,5
+9780000004819,Foundations of Genetics,Sarah Wright,Science,3
+9780000004826,Foundations of Earth Science,Daniel Allen,Science,4
+9780000004833,Foundations of Ecology,Emma Mitchell,Science,3
+9780000004840,Foundations of Organic Chemistry,Michael Williams,Science,2
+9780000004857,Physics: A Practical Guide,Olivia Davies,Science,2
+9780000004864,Chemistry: A Practical Guide,William Lewis,Science,2
+9780000004871,Biology: A Practical Guide,Amelia Nelson,Science,4
+9780000004888,Environmental Science: A Practical Guide,Noah Cooper,Science,3
+9780000004895,Astronomy: A Practical Guide,Grace Anderson,Science,4
+9780000004901,Microbiology: A Practical Guide,Thomas Hall,Science,2
+9780000004918,Genetics: A Practical Guide,Sophie Baker,Science,6
+9780000004925,Earth Science: A Practical Guide,Oliver Parker,Science,2
+9780000004932,Ecology: A Practical Guide,Isabella Brown,Science,3
+9780000004949,Organic Chemistry: A Practical Guide,George Thompson,Science,5
+9780000004956,Introduction to Physics,Mia King,Science,2
+9780000004963,Introduction to Chemistry,Henry Evans,Science,3
+9780000004970,Introduction to Biology,Charlotte Smith,Science,3
+9780000004987,Introduction to Environmental Science,Jack Robinson,Science,5
+9780000004994,Introduction to Astronomy,Emily Young,Science,2
+9780000005007,Introduction to Microbiology,Alexander Carter,Science,3
+9780000005014,Introduction to Genetics,Ava Taylor,Science,2
+9780000005021,Introduction to Earth Science,Leo Walker,Science,2
+9780000005038,Introduction to Ecology,Jessica Clark,Science,6
+9780000005045,Introduction to Organic Chemistry,Samuel Adams,Science,6
+9780000005052,Physics in Practice,Freya Morgan,Science,5
+9780000005069,Chemistry in Practice,Oscar Wilson,Science,5
+9780000005076,Biology in Practice,Ella Green,Science,4
+9780000005083,Environmental Science in Practice,Adam Scott,Science,2
+9780000005090,Astronomy in Practice,Hannah Turner,Science,5
+9780000005106,Microbiology in Practice,Ethan Johnson,Science,3
+9780000005113,Genetics in Practice,Lily Wright,Science,4
+9780000005120,Earth Science in Practice,Lucas Allen,Science,3
+9780000005137,Ecology in Practice,Ruby Mitchell,Science,5
+9780000005144,Organic Chemistry in Practice,Benjamin Williams,Science,2
+9780000005151,Principles of Physics,Chloe Davies,Science,2
+9780000005168,Principles of Chemistry,Isaac Lewis,Science,5
+9780000005175,Principles of Biology,Alice Nelson,Science,2
+9780000005182,Principles of Environmental Science,Jacob Cooper,Science,6
+9780000005199,Principles of Astronomy,Eva Anderson,Science,5
+9780000005205,Principles of Microbiology,James Hall,Science,6
+9780000005212,Principles of Genetics,Sarah Baker,Science,5
+9780000005229,Principles of Earth Science,Daniel Parker,Science,4
+9780000005236,Principles of Ecology,Emma Brown,Science,4
+9780000005243,Principles of Organic Chemistry,Michael Thompson,Science,5
+9780000005250,Advanced Physics,Olivia King,Science,2
+9780000005267,Advanced Chemistry,William Evans,Science,4
+9780000005274,Advanced Biology,Amelia Smith,Science,4
+9780000005281,Advanced Environmental Science,Noah Robinson,Science,5
+9780000005298,Advanced Astronomy,Grace Young,Science,3
+9780000005304,Advanced Microbiology,Thomas Carter,Science,5
+9780000005311,Advanced Genetics,Sophie Taylor,Science,3
+9780000005328,Advanced Earth Science,Oliver Walker,Science,6
+9780000005335,Advanced Ecology,Isabella Clark,Science,5
+9780000005342,Advanced Organic Chemistry,George Adams,Science,6
+9780000005359,Understanding Physics,Mia Morgan,Science,2
+9780000005366,Understanding Chemistry,Henry Wilson,Science,3
+9780000005373,Understanding Biology,Charlotte Green,Science,3
+9780000005380,Understanding Environmental Science,Jack Scott,Science,3
+9780000005397,Understanding Astronomy,Emily Turner,Science,2
+9780000005403,Understanding Microbiology,James Johnson,Science,3
+9780000005410,Understanding Genetics,Sarah Wright,Science,2
+9780000005427,Understanding Earth Science,Daniel Allen,Science,6
+9780000005434,Understanding Ecology,Emma Mitchell,Science,6
+9780000005441,Understanding Organic Chemistry,Michael Williams,Science,6
+9780000005458,Physics: Core Concepts,Olivia Davies,Science,3
+9780000005465,Chemistry: Core Concepts,William Lewis,Science,2
+9780000005472,Biology: Core Concepts,Amelia Nelson,Science,2
+9780000005489,Environmental Science: Core Concepts,Noah Cooper,Science,5
+9780000005496,Astronomy: Core Concepts,Grace Anderson,Science,5
+9780000005502,Microbiology: Core Concepts,Thomas Hall,Science,3
+9780000005519,Genetics: Core Concepts,Sophie Baker,Science,3
+9780000005526,Earth Science: Core Concepts,Oliver Parker,Science,3
+9780000005533,Ecology: Core Concepts,Isabella Brown,Science,4
+9780000005540,Organic Chemistry: Core Concepts,George Thompson,Science,6
+9780000005557,Physics Handbook,Mia King,Science,5
+9780000005564,Chemistry Handbook,Henry Evans,Science,3
+9780000005571,Biology Handbook,Charlotte Smith,Science,6
+9780000005588,Environmental Science Handbook,Jack Robinson,Science,3
+9780000005595,Astronomy Handbook,Emily Young,Science,6
+9780000005601,Microbiology Handbook,Alexander Carter,Science,4
+9780000005618,Genetics Handbook,Ava Taylor,Science,5
+9780000005625,Earth Science Handbook,Leo Walker,Science,5
+9780000005632,Ecology Handbook,Jessica Clark,Science,2
+9780000005649,Organic Chemistry Handbook,Samuel Adams,Science,5
+9780000005656,Studies in Physics,Freya Morgan,Science,6
+9780000005663,Studies in Chemistry,Oscar Wilson,Science,2
+9780000005670,Studies in Biology,Ella Green,Science,6
+9780000005687,Studies in Environmental Science,Adam Scott,Science,5
+9780000005694,Studies in Astronomy,Hannah Turner,Science,3
+9780000005700,Studies in Microbiology,Ethan Johnson,Science,5
+9780000005717,Studies in Genetics,Lily Wright,Science,4
+9780000005724,Studies in Earth Science,Lucas Allen,Science,5
+9780000005731,Studies in Ecology,Ruby Mitchell,Science,6
+9780000005748,Studies in Organic Chemistry,Benjamin Williams,Science,3
+9780000005755,Foundations of British History,Chloe Davies,History,2
+9780000005762,Foundations of Ancient Civilisations,Isaac Lewis,History,6
+9780000005779,Foundations of Modern Europe,Alice Nelson,History,3
+9780000005786,Foundations of Medieval Britain,Jacob Cooper,History,6
+9780000005793,Foundations of World History,Eva Anderson,History,6
+9780000005809,Foundations of Social History,James Hall,History,4
+9780000005816,Foundations of Industrial Revolution,Sarah Baker,History,5
+9780000005823,Foundations of Historical Research,Daniel Parker,History,6
+9780000005830,British History: A Practical Guide,Emma Brown,History,2
+9780000005847,Ancient Civilisations: A Practical Guide,Michael Thompson,History,6
+9780000005854,Modern Europe: A Practical Guide,Olivia King,History,5
+9780000005861,Medieval Britain: A Practical Guide,William Evans,History,5
+9780000005878,World History: A Practical Guide,Amelia Smith,History,6
+9780000005885,Social History: A Practical Guide,Noah Robinson,History,6
+9780000005892,Industrial Revolution: A Practical Guide,Grace Young,History,5
+9780000005908,Historical Research: A Practical Guide,Thomas Carter,History,6
+9780000005915,Introduction to British History,Sophie Taylor,History,4
+9780000005922,Introduction to Ancient Civilisations,Oliver Walker,History,3
+9780000005939,Introduction to Modern Europe,Isabella Clark,History,2
+9780000005946,Introduction to Medieval Britain,George Adams,History,5
+9780000005953,Introduction to World History,Mia Morgan,History,6
+9780000005960,Introduction to Social History,Henry Wilson,History,3
+9780000005977,Introduction to Industrial Revolution,Charlotte Green,History,2
+9780000005984,Introduction to Historical Research,Jack Scott,History,5
+9780000005991,British History in Practice,Emily Turner,History,3
+9780000006004,Ancient Civilisations in Practice,James Johnson,History,5
+9780000006011,Modern Europe in Practice,Sarah Wright,History,2
+9780000006028,Medieval Britain in Practice,Daniel Allen,History,6
+9780000006035,World History in Practice,Emma Mitchell,History,3
+9780000006042,Social History in Practice,Michael Williams,History,2
+9780000006059,Industrial Revolution in Practice,Olivia Davies,History,6
+9780000006066,Historical Research in Practice,William Lewis,History,5
+9780000006073,Principles of British History,Amelia Nelson,History,5
+9780000006080,Principles of Ancient Civilisations,Noah Cooper,History,5
+9780000006097,Principles of Modern Europe,Grace Anderson,History,4
+9780000006103,Principles of Medieval Britain,Thomas Hall,History,5
+9780000006110,Principles of World History,Sophie Baker,History,4
+9780000006127,Principles of Social History,Oliver Parker,History,6
+9780000006134,Principles of Industrial Revolution,Isabella Brown,History,5
+9780000006141,Principles of Historical Research,George Thompson,History,6
+9780000006158,Advanced British History,Mia King,History,3
+9780000006165,Advanced Ancient Civilisations,Henry Evans,History,4
+9780000006172,Advanced Modern Europe,Charlotte Smith,History,4
+9780000006189,Advanced Medieval Britain,Jack Robinson,History,2
+9780000006196,Advanced World History,Emily Young,History,4
+9780000006202,Advanced Social History,Alexander Carter,History,4
+9780000006219,Advanced Industrial Revolution,Ava Taylor,History,4
+9780000006226,Advanced Historical Research,Leo Walker,History,5
+9780000006233,Understanding British History,Jessica Clark,History,6
+9780000006240,Understanding Ancient Civilisations,Samuel Adams,History,5
+9780000006257,Understanding Modern Europe,Freya Morgan,History,2
+9780000006264,Understanding Medieval Britain,Oscar Wilson,History,3
+9780000006271,Understanding World History,Ella Green,History,3
+9780000006288,Understanding Social History,Adam Scott,History,6
+9780000006295,Understanding Industrial Revolution,Hannah Turner,History,4
+9780000006301,Understanding Historical Research,Ethan Johnson,History,6
+9780000006318,British History: Core Concepts,Lily Wright,History,2
+9780000006325,Ancient Civilisations: Core Concepts,Lucas Allen,History,4
+9780000006332,Modern Europe: Core Concepts,Ruby Mitchell,History,4
+9780000006349,Medieval Britain: Core Concepts,Benjamin Williams,History,4
+9780000006356,World History: Core Concepts,Chloe Davies,History,4
+9780000006363,Social History: Core Concepts,Isaac Lewis,History,5
+9780000006370,Industrial Revolution: Core Concepts,Alice Nelson,History,6
+9780000006387,Historical Research: Core Concepts,Jacob Cooper,History,5
+9780000006394,British History Handbook,Eva Anderson,History,5
+9780000006400,Ancient Civilisations Handbook,James Hall,History,4
+9780000006417,Modern Europe Handbook,Sarah Baker,History,5
+9780000006424,Medieval Britain Handbook,Daniel Parker,History,5
+9780000006431,World History Handbook,Emma Brown,History,2
+9780000006448,Social History Handbook,Michael Thompson,History,3
+9780000006455,Industrial Revolution Handbook,Olivia King,History,3
+9780000006462,Historical Research Handbook,William Evans,History,4
+9780000006479,Studies in British History,Amelia Smith,History,3
+9780000006486,Studies in Ancient Civilisations,Noah Robinson,History,6
+9780000006493,Studies in Modern Europe,Grace Young,History,6
+9780000006509,Foundations of Modern Fiction,Thomas Carter,Literature,6
+9780000006516,Foundations of English Poetry,Sophie Taylor,Literature,6
+9780000006523,Foundations of Drama,Oliver Walker,Literature,2
+9780000006530,Foundations of Literary Theory,Isabella Clark,Literature,4
+9780000006547,Foundations of Creative Writing,George Adams,Literature,2
+9780000006554,Foundations of World Literature,Mia Morgan,Literature,6
+9780000006561,Foundations of Shakespeare,Henry Wilson,Literature,3
+9780000006578,Foundations of Victorian Literature,Charlotte Green,Literature,3
+9780000006585,Foundations of Contemporary Poetry,Jack Scott,Literature,2
+9780000006592,Foundations of Short Stories,Emily Turner,Literature,5
+9780000006608,Modern Fiction: A Practical Guide,James Johnson,Literature,2
+9780000006615,English Poetry: A Practical Guide,Sarah Wright,Literature,2
+9780000006622,Drama: A Practical Guide,Daniel Allen,Literature,5
+9780000006639,Literary Theory: A Practical Guide,Emma Mitchell,Literature,3
+9780000006646,Creative Writing: A Practical Guide,Michael Williams,Literature,4
+9780000006653,World Literature: A Practical Guide,Olivia Davies,Literature,4
+9780000006660,Shakespeare: A Practical Guide,William Lewis,Literature,5
+9780000006677,Victorian Literature: A Practical Guide,Amelia Nelson,Literature,2
+9780000006684,Contemporary Poetry: A Practical Guide,Noah Cooper,Literature,6
+9780000006691,Short Stories: A Practical Guide,Grace Anderson,Literature,2
+9780000006707,Introduction to Modern Fiction,Thomas Hall,Literature,5
+9780000006714,Introduction to English Poetry,Sophie Baker,Literature,5
+9780000006721,Introduction to Drama,Oliver Parker,Literature,2
+9780000006738,Introduction to Literary Theory,Isabella Brown,Literature,4
+9780000006745,Introduction to Creative Writing,George Thompson,Literature,4
+9780000006752,Introduction to World Literature,Mia King,Literature,3
+9780000006769,Introduction to Shakespeare,Henry Evans,Literature,3
+9780000006776,Introduction to Victorian Literature,Charlotte Smith,Literature,6
+9780000006783,Introduction to Contemporary Poetry,Jack Robinson,Literature,5
+9780000006790,Introduction to Short Stories,Emily Young,Literature,6
+9780000006806,Modern Fiction in Practice,Alexander Carter,Literature,3
+9780000006813,English Poetry in Practice,Ava Taylor,Literature,6
+9780000006820,Drama in Practice,Leo Walker,Literature,4
+9780000006837,Literary Theory in Practice,Jessica Clark,Literature,4
+9780000006844,Creative Writing in Practice,Samuel Adams,Literature,2
+9780000006851,World Literature in Practice,Freya Morgan,Literature,3
+9780000006868,Shakespeare in Practice,Oscar Wilson,Literature,6
+9780000006875,Victorian Literature in Practice,Ella Green,Literature,4
+9780000006882,Contemporary Poetry in Practice,Adam Scott,Literature,5
+9780000006899,Short Stories in Practice,Hannah Turner,Literature,3
+9780000006905,Principles of Modern Fiction,Ethan Johnson,Literature,6
+9780000006912,Principles of English Poetry,Lily Wright,Literature,3
+9780000006929,Principles of Drama,Lucas Allen,Literature,3
+9780000006936,Principles of Literary Theory,Ruby Mitchell,Literature,6
+9780000006943,Principles of Creative Writing,Benjamin Williams,Literature,6
+9780000006950,Principles of World Literature,Chloe Davies,Literature,3
+9780000006967,Principles of Shakespeare,Isaac Lewis,Literature,6
+9780000006974,Principles of Victorian Literature,Alice Nelson,Literature,5
+9780000006981,Principles of Contemporary Poetry,Jacob Cooper,Literature,3
+9780000006998,Principles of Short Stories,Eva Anderson,Literature,2
+9780000007001,Advanced Modern Fiction,James Hall,Literature,2
+9780000007018,Advanced English Poetry,Sarah Baker,Literature,3
+9780000007025,Advanced Drama,Daniel Parker,Literature,4
+9780000007032,Advanced Literary Theory,Emma Brown,Literature,2
+9780000007049,Advanced Creative Writing,Michael Thompson,Literature,2
+9780000007056,Advanced World Literature,Olivia King,Literature,3
+9780000007063,Advanced Shakespeare,William Evans,Literature,2
+9780000007070,Advanced Victorian Literature,Amelia Smith,Literature,2
+9780000007087,Advanced Contemporary Poetry,Noah Robinson,Literature,6
+9780000007094,Advanced Short Stories,Grace Young,Literature,2
+9780000007100,Understanding Modern Fiction,Thomas Carter,Literature,6
+9780000007117,Understanding English Poetry,Sophie Taylor,Literature,3
+9780000007124,Understanding Drama,Oliver Walker,Literature,3
+9780000007131,Understanding Literary Theory,Isabella Clark,Literature,3
+9780000007148,Understanding Creative Writing,George Adams,Literature,6
+9780000007155,Understanding World Literature,Mia Morgan,Literature,5
+9780000007162,Understanding Shakespeare,Henry Wilson,Literature,2
+9780000007179,Understanding Victorian Literature,Charlotte Green,Literature,3
+9780000007186,Understanding Contemporary Poetry,Jack Scott,Literature,3
+9780000007193,Understanding Short Stories,Emily Turner,Literature,6
+9780000007209,Modern Fiction: Core Concepts,James Johnson,Literature,5
+9780000007216,English Poetry: Core Concepts,Sarah Wright,Literature,3
+9780000007223,Drama: Core Concepts,Daniel Allen,Literature,4
+9780000007230,Literary Theory: Core Concepts,Emma Mitchell,Literature,2
+9780000007247,Creative Writing: Core Concepts,Michael Williams,Literature,6
+9780000007254,World Literature: Core Concepts,Olivia Davies,Literature,5
+9780000007261,Shakespeare: Core Concepts,William Lewis,Literature,4
+9780000007278,Victorian Literature: Core Concepts,Amelia Nelson,Literature,6
+9780000007285,Contemporary Poetry: Core Concepts,Noah Cooper,Literature,2
+9780000007292,Short Stories: Core Concepts,Grace Anderson,Literature,2
+9780000007308,Modern Fiction Handbook,Thomas Hall,Literature,6
+9780000007315,English Poetry Handbook,Sophie Baker,Literature,2
+9780000007322,Drama Handbook,Oliver Parker,Literature,2
+9780000007339,Literary Theory Handbook,Isabella Brown,Literature,6
+9780000007346,Creative Writing Handbook,George Thompson,Literature,6
+9780000007353,World Literature Handbook,Mia King,Literature,5
+9780000007360,Shakespeare Handbook,Henry Evans,Literature,4
+9780000007377,Victorian Literature Handbook,Charlotte Smith,Literature,6
+9780000007384,Contemporary Poetry Handbook,Jack Robinson,Literature,5
+9780000007391,Short Stories Handbook,Emily Young,Literature,4
+9780000007407,Studies in Modern Fiction,Alexander Carter,Literature,4
+9780000007414,Studies in English Poetry,Ava Taylor,Literature,4
+9780000007421,Studies in Drama,Leo Walker,Literature,6
+9780000007438,Studies in Literary Theory,Jessica Clark,Literature,6
+9780000007445,Studies in Creative Writing,Samuel Adams,Literature,6
+9780000007452,Studies in World Literature,Freya Morgan,Literature,2
+9780000007469,Studies in Shakespeare,Oscar Wilson,Literature,5
+9780000007476,Studies in Victorian Literature,Ella Green,Literature,2
+9780000007483,Studies in Contemporary Poetry,Adam Scott,Literature,2
+9780000007490,Studies in Short Stories,Hannah Turner,Literature,5
+9780000007506,Foundations of Cognitive Psychology,Ethan Johnson,Psychology,4
+9780000007513,Foundations of Developmental Psychology,Lily Wright,Psychology,6
+9780000007520,Foundations of Social Psychology,Lucas Allen,Psychology,6
+9780000007537,Foundations of Behavioural Science,Ruby Mitchell,Psychology,5
+9780000007544,Foundations of Mental Wellbeing,Benjamin Williams,Psychology,4
+9780000007551,Cognitive Psychology: A Practical Guide,Chloe Davies,Psychology,5
+9780000007568,Developmental Psychology: A Practical Guide,Isaac Lewis,Psychology,3
+9780000007575,Social Psychology: A Practical Guide,Alice Nelson,Psychology,6
+9780000007582,Behavioural Science: A Practical Guide,Jacob Cooper,Psychology,5
+9780000007599,Mental Wellbeing: A Practical Guide,Eva Anderson,Psychology,6
+9780000007605,Introduction to Cognitive Psychology,James Hall,Psychology,2
+9780000007612,Introduction to Developmental Psychology,Sarah Baker,Psychology,3
+9780000007629,Introduction to Social Psychology,Daniel Parker,Psychology,4
+9780000007636,Introduction to Behavioural Science,Emma Brown,Psychology,6
+9780000007643,Introduction to Mental Wellbeing,Michael Thompson,Psychology,3
+9780000007650,Cognitive Psychology in Practice,Olivia King,Psychology,3
+9780000007667,Developmental Psychology in Practice,William Evans,Psychology,6
+9780000007674,Social Psychology in Practice,Amelia Smith,Psychology,4
+9780000007681,Behavioural Science in Practice,Noah Robinson,Psychology,5
+9780000007698,Mental Wellbeing in Practice,Grace Young,Psychology,4
+9780000007704,Principles of Cognitive Psychology,Thomas Carter,Psychology,2
+9780000007711,Principles of Developmental Psychology,Sophie Taylor,Psychology,3
+9780000007728,Principles of Social Psychology,Oliver Walker,Psychology,4
+9780000007735,Principles of Behavioural Science,Isabella Clark,Psychology,5
+9780000007742,Principles of Mental Wellbeing,George Adams,Psychology,4
+9780000007759,Advanced Cognitive Psychology,Mia Morgan,Psychology,2
+9780000007766,Advanced Developmental Psychology,Henry Wilson,Psychology,5
+9780000007773,Advanced Social Psychology,Charlotte Green,Psychology,3
+9780000007780,Advanced Behavioural Science,Jack Scott,Psychology,5
+9780000007797,Advanced Mental Wellbeing,Emily Turner,Psychology,2
+9780000007803,Understanding Cognitive Psychology,James Johnson,Psychology,6
+9780000007810,Understanding Developmental Psychology,Sarah Wright,Psychology,2
+9780000007827,Understanding Social Psychology,Daniel Allen,Psychology,4
+9780000007834,Understanding Behavioural Science,Emma Mitchell,Psychology,4
+9780000007841,Understanding Mental Wellbeing,Michael Williams,Psychology,4
+9780000007858,Cognitive Psychology: Core Concepts,Olivia Davies,Psychology,5
+9780000007865,Developmental Psychology: Core Concepts,William Lewis,Psychology,5
+9780000007872,Social Psychology: Core Concepts,Amelia Nelson,Psychology,2
+9780000007889,Behavioural Science: Core Concepts,Noah Cooper,Psychology,3
+9780000007896,Mental Wellbeing: Core Concepts,Grace Anderson,Psychology,2
+9780000007902,Cognitive Psychology Handbook,Thomas Hall,Psychology,3
+9780000007919,Developmental Psychology Handbook,Sophie Baker,Psychology,6
+9780000007926,Social Psychology Handbook,Oliver Parker,Psychology,4
+9780000007933,Behavioural Science Handbook,Isabella Brown,Psychology,3
+9780000007940,Mental Wellbeing Handbook,George Thompson,Psychology,2
+9780000007957,Studies in Cognitive Psychology,Mia King,Psychology,6
+9780000007964,Studies in Developmental Psychology,Henry Evans,Psychology,6
+9780000007971,Studies in Social Psychology,Charlotte Smith,Psychology,4
+9780000007988,Studies in Behavioural Science,Jack Robinson,Psychology,2
+9780000007995,Studies in Mental Wellbeing,Emily Young,Psychology,6
+9780000008008,Foundations of Teaching Practice,Alexander Carter,Education,5
+9780000008015,Foundations of Learning Theory,Ava Taylor,Education,3
+9780000008022,Foundations of Inclusive Education,Leo Walker,Education,5
+9780000008039,Foundations of Curriculum Design,Jessica Clark,Education,3
+9780000008046,Foundations of Assessment Methods,Samuel Adams,Education,4
+9780000008053,Teaching Practice: A Practical Guide,Freya Morgan,Education,6
+9780000008060,Learning Theory: A Practical Guide,Oscar Wilson,Education,4
+9780000008077,Inclusive Education: A Practical Guide,Ella Green,Education,2
+9780000008084,Curriculum Design: A Practical Guide,Adam Scott,Education,4
+9780000008091,Assessment Methods: A Practical Guide,Hannah Turner,Education,6
+9780000008107,Introduction to Teaching Practice,Ethan Johnson,Education,3
+9780000008114,Introduction to Learning Theory,Lily Wright,Education,2
+9780000008121,Introduction to Inclusive Education,Lucas Allen,Education,4
+9780000008138,Introduction to Curriculum Design,Ruby Mitchell,Education,2
+9780000008145,Introduction to Assessment Methods,Benjamin Williams,Education,5
+9780000008152,Teaching Practice in Practice,Chloe Davies,Education,5
+9780000008169,Learning Theory in Practice,Isaac Lewis,Education,6
+9780000008176,Inclusive Education in Practice,Alice Nelson,Education,4
+9780000008183,Curriculum Design in Practice,Jacob Cooper,Education,6
+9780000008190,Assessment Methods in Practice,Eva Anderson,Education,2
+9780000008206,Principles of Teaching Practice,James Hall,Education,5
+9780000008213,Principles of Learning Theory,Sarah Baker,Education,2
+9780000008220,Principles of Inclusive Education,Daniel Parker,Education,6
+9780000008237,Principles of Curriculum Design,Emma Brown,Education,5
+9780000008244,Principles of Assessment Methods,Michael Thompson,Education,5
+9780000008251,Advanced Teaching Practice,Olivia King,Education,4
+9780000008268,Advanced Learning Theory,William Evans,Education,5
+9780000008275,Advanced Inclusive Education,Amelia Smith,Education,3
+9780000008282,Advanced Curriculum Design,Noah Robinson,Education,6
+9780000008299,Advanced Assessment Methods,Grace Young,Education,3
+9780000008305,Understanding Teaching Practice,Thomas Carter,Education,2
+9780000008312,Understanding Learning Theory,Sophie Taylor,Education,4
+9780000008329,Understanding Inclusive Education,Oliver Walker,Education,5
+9780000008336,Understanding Curriculum Design,Isabella Clark,Education,2
+9780000008343,Understanding Assessment Methods,George Adams,Education,3
+9780000008350,Teaching Practice: Core Concepts,Mia Morgan,Education,6
+9780000008367,Learning Theory: Core Concepts,Henry Wilson,Education,5
+9780000008374,Inclusive Education: Core Concepts,Charlotte Green,Education,2
+9780000008381,Curriculum Design: Core Concepts,Jack Scott,Education,4
+9780000008398,Assessment Methods: Core Concepts,Emily Turner,Education,2
+9780000008404,Teaching Practice Handbook,James Johnson,Education,3
+9780000008411,Learning Theory Handbook,Sarah Wright,Education,5
+9780000008428,Inclusive Education Handbook,Daniel Allen,Education,5
+9780000008435,Curriculum Design Handbook,Emma Mitchell,Education,3
+9780000008442,Assessment Methods Handbook,Michael Williams,Education,5
+9780000008459,Studies in Teaching Practice,Olivia Davies,Education,4
+9780000008466,Studies in Learning Theory,William Lewis,Education,2
+9780000008473,Studies in Inclusive Education,Amelia Nelson,Education,5
+9780000008480,Studies in Curriculum Design,Noah Cooper,Education,3
+9780000008497,Studies in Assessment Methods,Grace Anderson,Education,3
+9780000008503,Foundations of Contract Law,Thomas Hall,Law,4
+9780000008510,Foundations of Public Law,Sophie Baker,Law,2
+9780000008527,Foundations of Criminal Law,Oliver Parker,Law,3
+9780000008534,Foundations of Employment Law,Isabella Brown,Law,2
+9780000008541,Foundations of Legal Research,George Thompson,Law,6
+9780000008558,Contract Law: A Practical Guide,Mia King,Law,3
+9780000008565,Public Law: A Practical Guide,Henry Evans,Law,6
+9780000008572,Criminal Law: A Practical Guide,Charlotte Smith,Law,2
+9780000008589,Employment Law: A Practical Guide,Jack Robinson,Law,3
+9780000008596,Legal Research: A Practical Guide,Emily Young,Law,4
+9780000008602,Introduction to Contract Law,Alexander Carter,Law,3
+9780000008619,Introduction to Public Law,Ava Taylor,Law,4
+9780000008626,Introduction to Criminal Law,Leo Walker,Law,3
+9780000008633,Introduction to Employment Law,Jessica Clark,Law,2
+9780000008640,Introduction to Legal Research,Samuel Adams,Law,3
+9780000008657,Contract Law in Practice,Freya Morgan,Law,6
+9780000008664,Public Law in Practice,Oscar Wilson,Law,3
+9780000008671,Criminal Law in Practice,Ella Green,Law,6
+9780000008688,Employment Law in Practice,Adam Scott,Law,5
+9780000008695,Legal Research in Practice,Hannah Turner,Law,3
+9780000008701,Principles of Contract Law,Ethan Johnson,Law,4
+9780000008718,Principles of Public Law,Lily Wright,Law,4
+9780000008725,Principles of Criminal Law,Lucas Allen,Law,3
+9780000008732,Principles of Employment Law,Ruby Mitchell,Law,3
+9780000008749,Principles of Legal Research,Benjamin Williams,Law,5
+9780000008756,Advanced Contract Law,Chloe Davies,Law,3
+9780000008763,Advanced Public Law,Isaac Lewis,Law,6
+9780000008770,Advanced Criminal Law,Alice Nelson,Law,2
+9780000008787,Advanced Employment Law,Jacob Cooper,Law,2
+9780000008794,Advanced Legal Research,Eva Anderson,Law,3
+9780000008800,Understanding Contract Law,James Hall,Law,3
+9780000008817,Understanding Public Law,Sarah Baker,Law,5
+9780000008824,Understanding Criminal Law,Daniel Parker,Law,6
+9780000008831,Understanding Employment Law,Emma Brown,Law,6
+9780000008848,Understanding Legal Research,Michael Thompson,Law,2
+9780000008855,Contract Law: Core Concepts,Olivia King,Law,4
+9780000008862,Public Law: Core Concepts,William Evans,Law,5
+9780000008879,Criminal Law: Core Concepts,Amelia Smith,Law,5
+9780000008886,Employment Law: Core Concepts,Noah Robinson,Law,2
+9780000008893,Legal Research: Core Concepts,Grace Young,Law,5
+9780000008909,Contract Law Handbook,Thomas Carter,Law,2
+9780000008916,Public Law Handbook,Sophie Taylor,Law,4
+9780000008923,Criminal Law Handbook,Oliver Walker,Law,6
+9780000008930,Employment Law Handbook,Isabella Clark,Law,2
+9780000008947,Legal Research Handbook,George Adams,Law,5
+9780000008954,Studies in Contract Law,Mia Morgan,Law,5
+9780000008961,Studies in Public Law,Henry Wilson,Law,6
+9780000008978,Studies in Criminal Law,Charlotte Green,Law,5
+9780000008985,Studies in Employment Law,Jack Scott,Law,5
+9780000008992,Studies in Legal Research,Emily Turner,Law,5
+9780000009005,Foundations of Public Health,James Johnson,Health and Social Care,4
+9780000009012,Foundations of Social Care,Sarah Wright,Health and Social Care,3
+9780000009029,Foundations of Anatomy,Daniel Allen,Health and Social Care,5
+9780000009036,Foundations of Healthcare Ethics,Emma Mitchell,Health and Social Care,6
+9780000009043,Foundations of Community Care,Michael Williams,Health and Social Care,2
+9780000009050,Public Health: A Practical Guide,Olivia Davies,Health and Social Care,4
+9780000009067,Social Care: A Practical Guide,William Lewis,Health and Social Care,5
+9780000009074,Anatomy: A Practical Guide,Amelia Nelson,Health and Social Care,2
+9780000009081,Healthcare Ethics: A Practical Guide,Noah Cooper,Health and Social Care,5
+9780000009098,Community Care: A Practical Guide,Grace Anderson,Health and Social Care,5
+9780000009104,Introduction to Public Health,Thomas Hall,Health and Social Care,4
+9780000009111,Introduction to Social Care,Sophie Baker,Health and Social Care,3
+9780000009128,Introduction to Anatomy,Oliver Parker,Health and Social Care,5
+9780000009135,Introduction to Healthcare Ethics,Isabella Brown,Health and Social Care,3
+9780000009142,Introduction to Community Care,George Thompson,Health and Social Care,2
+9780000009159,Public Health in Practice,Mia King,Health and Social Care,3
+9780000009166,Social Care in Practice,Henry Evans,Health and Social Care,4
+9780000009173,Anatomy in Practice,Charlotte Smith,Health and Social Care,6
+9780000009180,Healthcare Ethics in Practice,Jack Robinson,Health and Social Care,4
+9780000009197,Community Care in Practice,Emily Young,Health and Social Care,3
+9780000009203,Principles of Public Health,Alexander Carter,Health and Social Care,3
+9780000009210,Principles of Social Care,Ava Taylor,Health and Social Care,5
+9780000009227,Principles of Anatomy,Leo Walker,Health and Social Care,4
+9780000009234,Principles of Healthcare Ethics,Jessica Clark,Health and Social Care,3
+9780000009241,Principles of Community Care,Samuel Adams,Health and Social Care,2
+9780000009258,Advanced Public Health,Freya Morgan,Health and Social Care,3
+9780000009265,Advanced Social Care,Oscar Wilson,Health and Social Care,5
+9780000009272,Advanced Anatomy,Ella Green,Health and Social Care,5
+9780000009289,Advanced Healthcare Ethics,Adam Scott,Health and Social Care,2
+9780000009296,Advanced Community Care,Hannah Turner,Health and Social Care,2
+9780000009302,Understanding Public Health,Ethan Johnson,Health and Social Care,5
+9780000009319,Understanding Social Care,Lily Wright,Health and Social Care,3
+9780000009326,Understanding Anatomy,Lucas Allen,Health and Social Care,5
+9780000009333,Understanding Healthcare Ethics,Ruby Mitchell,Health and Social Care,6
+9780000009340,Understanding Community Care,Benjamin Williams,Health and Social Care,5
+9780000009357,Public Health: Core Concepts,Chloe Davies,Health and Social Care,6
+9780000009364,Social Care: Core Concepts,Isaac Lewis,Health and Social Care,6
+9780000009371,Anatomy: Core Concepts,Alice Nelson,Health and Social Care,6
+9780000009388,Healthcare Ethics: Core Concepts,Jacob Cooper,Health and Social Care,6
+9780000009395,Community Care: Core Concepts,Eva Anderson,Health and Social Care,2
+9780000009401,Public Health Handbook,James Hall,Health and Social Care,3
+9780000009418,Social Care Handbook,Sarah Baker,Health and Social Care,4
+9780000009425,Anatomy Handbook,Daniel Parker,Health and Social Care,2
+9780000009432,Healthcare Ethics Handbook,Emma Brown,Health and Social Care,6
+9780000009449,Community Care Handbook,Michael Thompson,Health and Social Care,4
+9780000009456,Studies in Public Health,Olivia King,Health and Social Care,4
+9780000009463,Studies in Social Care,William Evans,Health and Social Care,2
+9780000009470,Studies in Anatomy,Amelia Smith,Health and Social Care,5
+9780000009487,Studies in Healthcare Ethics,Noah Robinson,Health and Social Care,5
+9780000009494,Studies in Community Care,Grace Young,Health and Social Care,2
+9780000009500,Foundations of Microeconomics,Thomas Carter,Economics,3
+9780000009517,Foundations of Macroeconomics,Sophie Taylor,Economics,6
+9780000009524,Foundations of Economic Policy,Oliver Walker,Economics,3
+9780000009531,Foundations of International Trade,Isabella Clark,Economics,6
+9780000009548,Foundations of Development Economics,George Adams,Economics,3
+9780000009555,Microeconomics: A Practical Guide,Mia Morgan,Economics,5
+9780000009562,Macroeconomics: A Practical Guide,Henry Wilson,Economics,5
+9780000009579,Economic Policy: A Practical Guide,Charlotte Green,Economics,5
+9780000009586,International Trade: A Practical Guide,Jack Scott,Economics,6
+9780000009593,Development Economics: A Practical Guide,Emily Turner,Economics,5
+9780000009609,Introduction to Microeconomics,James Johnson,Economics,6
+9780000009616,Introduction to Macroeconomics,Sarah Wright,Economics,4
+9780000009623,Introduction to Economic Policy,Daniel Allen,Economics,3
+9780000009630,Introduction to International Trade,Emma Mitchell,Economics,3
+9780000009647,Introduction to Development Economics,Michael Williams,Economics,3
+9780000009654,Microeconomics in Practice,Olivia Davies,Economics,3
+9780000009661,Macroeconomics in Practice,William Lewis,Economics,2
+9780000009678,Economic Policy in Practice,Amelia Nelson,Economics,2
+9780000009685,International Trade in Practice,Noah Cooper,Economics,6
+9780000009692,Development Economics in Practice,Grace Anderson,Economics,6
+9780000009708,Principles of Microeconomics,Thomas Hall,Economics,4
+9780000009715,Principles of Macroeconomics,Sophie Baker,Economics,2
+9780000009722,Principles of Economic Policy,Oliver Parker,Economics,6
+9780000009739,Principles of International Trade,Isabella Brown,Economics,3
+9780000009746,Principles of Development Economics,George Thompson,Economics,2
+9780000009753,Advanced Microeconomics,Mia King,Economics,5
+9780000009760,Advanced Macroeconomics,Henry Evans,Economics,3
+9780000009777,Advanced Economic Policy,Charlotte Smith,Economics,6
+9780000009784,Advanced International Trade,Jack Robinson,Economics,3
+9780000009791,Advanced Development Economics,Emily Young,Economics,3
+9780000009807,Understanding Microeconomics,Alexander Carter,Economics,3
+9780000009814,Understanding Macroeconomics,Ava Taylor,Economics,3
+9780000009821,Understanding Economic Policy,Leo Walker,Economics,6
+9780000009838,Understanding International Trade,Jessica Clark,Economics,3
+9780000009845,Understanding Development Economics,Samuel Adams,Economics,5
+9780000009852,Microeconomics: Core Concepts,Freya Morgan,Economics,2
+9780000009869,Macroeconomics: Core Concepts,Oscar Wilson,Economics,5
+9780000009876,Economic Policy: Core Concepts,Ella Green,Economics,2
+9780000009883,International Trade: Core Concepts,Adam Scott,Economics,6
+9780000009890,Development Economics: Core Concepts,Hannah Turner,Economics,6
+9780000009906,Microeconomics Handbook,Ethan Johnson,Economics,6
+9780000009913,Macroeconomics Handbook,Lily Wright,Economics,2
+9780000009920,Economic Policy Handbook,Lucas Allen,Economics,4
+9780000009937,International Trade Handbook,Ruby Mitchell,Economics,3
+9780000009944,Development Economics Handbook,Benjamin Williams,Economics,5
+9780000009951,Studies in Microeconomics,Chloe Davies,Economics,5
+9780000009968,Studies in Macroeconomics,Isaac Lewis,Economics,2
+9780000009975,Studies in Economic Policy,Alice Nelson,Economics,4
+9780000009982,Studies in International Trade,Jacob Cooper,Economics,4
+9780000009999,Studies in Development Economics,Eva Anderson,Economics,4

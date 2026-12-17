@@ -1,0 +1,85 @@
+experiment,input_size,source,metric,value,unit
+Loading,100,Synthetic,List,500.0,ns
+Loading,100,Synthetic,Dictionary,4100.0,ns
+Loading,100,Synthetic,Deque,1300.0,ns
+Loading,1000,Synthetic,List,1900.0,ns
+Loading,1000,Synthetic,Dictionary,41100.0,ns
+Loading,1000,Synthetic,Deque,4900.0,ns
+Loading,10000,Synthetic,List,22500.0,ns
+Loading,10000,Synthetic,Dictionary,463900.0,ns
+Loading,10000,Synthetic,Deque,54500.0,ns
+Loading,100000,Synthetic,List,639800.0,ns
+Loading,100000,Synthetic,Dictionary,10537600.0,ns
+Loading,100000,Synthetic,Deque,1495600.0,ns
+Searching,100,Synthetic,Last linear,2393.2,ns
+Searching,100,Synthetic,Last binary,712.0,ns
+Searching,100,Synthetic,Last dict,55.4,ns
+Searching,100,Synthetic,Missing linear,2375.3,ns
+Searching,100,Synthetic,Missing binary,633.6,ns
+Searching,100,Synthetic,Missing dict,51.5,ns
+Searching,100,Synthetic,Sort prep,129900,ns
+Searching,100,Synthetic,Genre linear,43331.8,ns
+Searching,100,Synthetic,Genre indexed,1730.9,ns
+Searching,100,Synthetic,Genre matches,20,records
+Searching,100,Synthetic,Multi linear,47979.2,ns
+Searching,100,Synthetic,Multi indexed,2386.4,ns
+Searching,100,Synthetic,Multi matches,13,records
+Searching,1000,Synthetic,Last linear,23477.0,ns
+Searching,1000,Synthetic,Last binary,1167.4,ns
+Searching,1000,Synthetic,Last dict,61.9,ns
+Searching,1000,Synthetic,Missing linear,21911.0,ns
+Searching,1000,Synthetic,Missing binary,1005.1,ns
+Searching,1000,Synthetic,Missing dict,51.6,ns
+Searching,1000,Synthetic,Sort prep,1333100,ns
+Searching,1000,Synthetic,Genre linear,431659.0,ns
+Searching,1000,Synthetic,Genre indexed,8505.0,ns
+Searching,1000,Synthetic,Genre matches,200,records
+Searching,1000,Synthetic,Multi linear,485829.0,ns
+Searching,1000,Synthetic,Multi indexed,9832.0,ns
+Searching,1000,Synthetic,Multi matches,133,records
+Searching,10000,Synthetic,Last linear,243890.0,ns
+Searching,10000,Synthetic,Last binary,1574.9,ns
+Searching,10000,Synthetic,Last dict,58.7,ns
+Searching,10000,Synthetic,Missing linear,237130.0,ns
+Searching,10000,Synthetic,Missing binary,1423.3,ns
+Searching,10000,Synthetic,Missing dict,56.8,ns
+Searching,10000,Synthetic,Sort prep,17928200,ns
+Searching,10000,Synthetic,Genre linear,4281660.0,ns
+Searching,10000,Synthetic,Genre indexed,113890.0,ns
+Searching,10000,Synthetic,Genre matches,2000,records
+Searching,10000,Synthetic,Multi linear,4867160.0,ns
+Searching,10000,Synthetic,Multi indexed,145460.0,ns
+Searching,10000,Synthetic,Multi matches,1333,records
+Searching,100000,Synthetic,Last linear,3571300.0,ns
+Searching,100000,Synthetic,Last binary,1945.4,ns
+Searching,100000,Synthetic,Last dict,60.9,ns
+Searching,100000,Synthetic,Missing linear,3498400.0,ns
+Searching,100000,Synthetic,Missing binary,1768.5,ns
+Searching,100000,Synthetic,Missing dict,54.0,ns
+Searching,100000,Synthetic,Sort prep,206897400,ns
+Searching,100000,Synthetic,Genre linear,44328100.0,ns
+Searching,100000,Synthetic,Genre indexed,5923000.0,ns
+Searching,100000,Synthetic,Genre matches,20000,records
+Searching,100000,Synthetic,Multi linear,47185200.0,ns
+Searching,100000,Synthetic,Multi indexed,5223600.0,ns
+Searching,100000,Synthetic,Multi matches,13333,records
+Waitlist,100,Synthetic,List remove,130.0,ns
+Waitlist,100,Synthetic,List append,80.0,ns
+Waitlist,100,Synthetic,Deque remove,60.0,ns
+Waitlist,100,Synthetic,Deque append,100.0,ns
+Waitlist,1000,Synthetic,List remove,109.0,ns
+Waitlist,1000,Synthetic,List append,27.0,ns
+Waitlist,1000,Synthetic,Deque remove,24.0,ns
+Waitlist,1000,Synthetic,Deque append,27.0,ns
+Waitlist,10000,Synthetic,List remove,983.0,ns
+Waitlist,10000,Synthetic,List append,30.0,ns
+Waitlist,10000,Synthetic,Deque remove,25.0,ns
+Waitlist,10000,Synthetic,Deque append,27.0,ns
+Waitlist,100000,Synthetic,List remove,32153.0,ns
+Waitlist,100000,Synthetic,List append,1570.0,ns
+Waitlist,100000,Synthetic,Deque remove,38.0,ns
+Waitlist,100000,Synthetic,Deque append,31.0,ns
+Sorting,100,Synthetic,Merge sort ranking,161700.0,ns
+Sorting,1000,Synthetic,Merge sort ranking,2521000.0,ns
+Sorting,10000,Synthetic,Merge sort ranking,33293300.0,ns
+Sorting,100000,Synthetic,Merge sort ranking,452129800.0,ns
