@@ -10,7 +10,8 @@ A Python terminal application for Newcastle College's library scenario. The prot
 - [Library operations](#4-library-operations)
 - [Performance evaluation and Big-O](#5-performance-evaluation-and-big-o)
 - [Automated testing](#6-automated-testing)
-- [Test plan and evidence](#7-test-plan-and-evidence)
+- [Requirements](#7-requirements)
+- [Test plan and evidence](#8-test-plan-and-evidence)
 
 ## 1. Run the application
 
@@ -195,7 +196,51 @@ Automated unit tests provide repeatable checks of library logic without having t
 
 ![24 automated tests passed](docs/testing/Automated_test.png)
 
-## 7. Test plan and evidence
+## 7. Requirements
+
+The following functional (FR) and non-functional (NFR) requirements are taken from the final technical report. Their identifiers are used in the test plan below to show which requirements each test covers.
+
+### Functional requirements
+
+| ID | Type of requirement | Description |
+| --- | --- | --- |
+| FR1 | Book management | Load, store and display book records and availability. |
+| FR2 | Member management | Store and display member details, borrowed books and fines. |
+| FR3 | Book searching | Search books by individual or multiple parameters. |
+| FR4 | Borrowing | Issue books, create loans and update availability. |
+| FR5 | Returning | Process returns, update stock and mark loans as inactive. |
+| FR6 | Waitlist management | Automatically allocate available books using FIFO. |
+| FR7 | Borrowing analytics | Display most borrowed books. |
+| FR8 | Stock management | Add new books and increase existing quantities. |
+| FR9 | Loan management | View and filter active, inactive and overdue loans. |
+| FR10 | Fine management | Calculate overdue fines and update outstanding balances. |
+| FR11 | Waitlist tracking | View waiting positions by ISBN or Member ID. |
+| FR12 | Sorting | Sort books by title, author, ISBN and availability. |
+| FR13 | Data generation | Generate unique book records with specified quantity ranges. |
+| FR14 | Performance analysis | Display data structures and compare execution times across input sizes. |
+| FR15 | Data persistence | Export modified records on exit and reload saved sessions. |
+
+### Non-functional requirements
+
+| ID | Type of requirement | Description |
+| --- | --- | --- |
+| NFR1 | Performance | Average O(1) book and member lookups. |
+| NFR2 | Search efficiency | Use secondary indexes to improve searching. |
+| NFR3 | Queue efficiency | Support O(1) enqueue and dequeue operations. |
+| NFR4 | Sorting efficiency | Use Merge Sort with O(N log N) complexity. |
+| NFR5 | Scalability | Support datasets of 100 to 100,000 records. |
+| NFR6 | Memory efficiency | Maintain linear memory growth as data increases. |
+| NFR7 | Usability | Provide clear menus and consistent navigation. |
+| NFR8 | Readability | Display a maximum of 20 records per page. |
+| NFR9 | Validation | Validate user inputs before processing. |
+| NFR10 | Reliability | Handle invalid operations and malformed data. |
+| NFR11 | Data integrity | Maintain consistency across related records. |
+| NFR12 | Data protection | Preserve original CSV files during operations and exports. |
+| NFR13 | Maintainability | Use modular, reusable and documented code. |
+| NFR14 | Portability | Run locally without external dependencies. |
+| NFR15 | Testing | Support automated tests and repeatable performance measurements. |
+
+## 8. Test plan and evidence
 
 The 30 planned cases cover normal, erroneous and extreme/boundary scenarios against the functional (FR) and non-functional (NFR) requirements in the report. T20 and T29 use targeted unit tests, and T30 uses a memory measurement command. The screenshot links open the original evidence individually; they are not embedded repeatedly, keeping this page readable.
 
