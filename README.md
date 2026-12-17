@@ -11,7 +11,6 @@ A Python terminal application for Newcastle College's library scenario. The prot
 - [Performance evaluation and Big-O](#5-performance-evaluation-and-big-o)
 - [Automated testing](#6-automated-testing)
 - [Test plan and evidence](#7-test-plan-and-evidence)
-- [Limitations](#8-limitations)
 
 ## 1. Run the application
 
